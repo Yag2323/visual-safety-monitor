@@ -1,0 +1,12 @@
+# Direct dependencies from the source development environment.
+facenet-pytorch==2.5.3
+joblib==1.5.3
+mediapipe==0.10.20
+numpy==1.26.4
+opencv-contrib-python==4.9.0.80
+opencv-python==4.9.0.80
+PyQt5==5.15.11
+scikit-learn==1.8.0
+torch==2.11.0
+torchvision==0.26.0
+ultralytics==8.4.30
